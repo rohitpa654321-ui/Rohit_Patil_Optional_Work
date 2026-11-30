@@ -1,0 +1,4 @@
+hi every one
+ we are learning file I/O
+ using Jawa
+I like programming file Jawa learning
